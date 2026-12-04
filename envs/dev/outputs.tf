@@ -9,3 +9,6 @@ output "public_subnet_ids" {
 output "private_subnet_ids" {
   value = module.vpc.private_subnets
 }
+output "web_url" {
+  value = "http://${aws_instance.web.public_ip}"
+}
