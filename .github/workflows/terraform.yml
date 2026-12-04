@@ -3,9 +3,15 @@ name: Terraform
 on:
   pull_request:
     branches: [main]
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
   push:
     branches: [main]
-
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+      
 permissions:
   contents: read
 
