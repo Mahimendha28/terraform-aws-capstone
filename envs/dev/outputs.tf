@@ -15,3 +15,12 @@ output "web_url" {
 output "alb_url" {
   value = "http://${aws_lb.web.dns_name}"
 }
+
+output "db_endpoint" {
+  value = aws_db_instance.db.endpoint
+}
+
+output "db_secret_arn" {
+  description = "Secrets Manager ARN holding the DB password"
+  value       = aws_db_instance.db.master_user_secret[0].secret_arn
+}
