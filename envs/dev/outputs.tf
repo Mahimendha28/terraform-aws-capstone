@@ -12,3 +12,6 @@ output "private_subnet_ids" {
 output "web_url" {
   value = "http://${aws_instance.web.public_ip}"
 }
+output "alb_url" {
+  value = "http://${aws_lb.web.dns_name}"
+}
